@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>API TACHOS Tester</title>
+    
+    <!-- CARGA DE TAILWIND CSS DESDE CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configuración para usar la fuente Inter y asegurarse de que Tailwind sea accesible -->
+    <style>
+      :root {
+        font-family: 'Inter', sans-serif;
+      }
+      /* Esto asegura que las clases de Tailwind funcionen */
+      @tailwind base;
+      @tailwind components;
+      @tailwind utilities;
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <!-- Carga del script principal de la aplicación React (main.jsx) -->
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
